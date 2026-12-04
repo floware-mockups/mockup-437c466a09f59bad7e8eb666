@@ -1,0 +1,587 @@
+{
+  "title": "Direzione dell’ente",
+  "description": "Quadro di comando per coordinare obiettivi, procedimenti, misure organizzative e decisioni dei responsabili di settore dell’ente immaginario Lumo Borgoverde. Situazione aggiornata al 04/12/2026; stati rappresentati con indicatori semaforici.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto-direzione",
+      "title": "Cruscotto direzione",
+      "description": "Riepilogo operativo per settore: priorità in ritardo, scadenze imminenti e decisioni da attuare.",
+      "metrics": [
+        {
+          "label": "Obiettivi in ritardo",
+          "value": "3"
+        },
+        {
+          "label": "Procedimenti oltre termine",
+          "value": "2"
+        },
+        {
+          "label": "Misure scadute",
+          "value": "2"
+        },
+        {
+          "label": "Decisioni da attuare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Settore",
+        "Semaforo",
+        "Obiettivi in ritardo",
+        "Procedimenti oltre termine",
+        "Misure scadute",
+        "Decisioni da attuare"
+      ],
+      "rows": [
+        [
+          "Affari generali",
+          "Verde",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Finanziario",
+          "Giallo",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Tecnico",
+          "Rosso",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Servizi alla persona",
+          "Giallo",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "Polizia locale",
+          "Verde",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "Coordinamento direzione",
+          "Verde",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "form": [
+        "Settore",
+        "Semaforo",
+        "Obiettivi in ritardo",
+        "Procedimenti oltre termine",
+        "Misure scadute",
+        "Decisioni da attuare"
+      ]
+    },
+    {
+      "id": "obiettivi-piao-peg",
+      "title": "Obiettivi PIAO e PEG",
+      "description": "Monitoraggio sintetico degli obiettivi per settore, con valore atteso, avanzamento e scadenza.",
+      "metrics": [
+        {
+          "label": "Obiettivi monitorati",
+          "value": "8"
+        },
+        {
+          "label": "In ritardo",
+          "value": "2"
+        },
+        {
+          "label": "A rischio",
+          "value": "2"
+        },
+        {
+          "label": "Raggiunti",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice obiettivo",
+        "Titolo",
+        "Settore",
+        "Responsabile",
+        "Indicatore",
+        "Valore atteso",
+        "Valore attuale",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "OB-01",
+          "Digitalizzare le deliberazioni",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "Atti digitalizzati",
+          "90%",
+          "82%",
+          "A rischio"
+        ],
+        [
+          "OB-02",
+          "Ridurre tempi di liquidazione",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "Giorni medi",
+          "20",
+          "18",
+          "In linea"
+        ],
+        [
+          "OB-03",
+          "Completare verifiche edilizie",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Pratiche verificate",
+          "60",
+          "41",
+          "In ritardo"
+        ],
+        [
+          "OB-04",
+          "Aggiornare la carta dei servizi",
+          "Servizi alla persona",
+          "Responsabile Servizi alla persona",
+          "Servizi aggiornati",
+          "12",
+          "8",
+          "A rischio"
+        ],
+        [
+          "OB-05",
+          "Pianificare controlli territoriali",
+          "Polizia locale",
+          "Responsabile Polizia locale",
+          "Controlli svolti",
+          "48",
+          "48",
+          "Raggiunto"
+        ],
+        [
+          "OB-06",
+          "Riorganizzare l’archivio",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "Fascicoli ordinati",
+          "500",
+          "500",
+          "Raggiunto"
+        ],
+        [
+          "OB-07",
+          "Rendere più rapida la manutenzione",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Interventi conclusi",
+          "35",
+          "22",
+          "In ritardo"
+        ],
+        [
+          "OB-08",
+          "Verificare le previsioni di entrata",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "Scostamento massimo",
+          "5%",
+          "4%",
+          "In linea"
+        ]
+      ],
+      "form": [
+        "Codice obiettivo",
+        "Titolo",
+        "Settore",
+        "Responsabile",
+        "Indicatore",
+        "Valore atteso",
+        "Valore attuale",
+        "Stato"
+      ]
+    },
+    {
+      "id": "tempi-procedimenti",
+      "title": "Tempi dei procedimenti",
+      "description": "Controllo dei procedimenti in corso e delle relative scadenze, per individuare tempestivamente ritardi e criticità.",
+      "metrics": [
+        {
+          "label": "Procedimenti monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Oltre termine",
+          "value": "2"
+        },
+        {
+          "label": "In scadenza",
+          "value": "2"
+        },
+        {
+          "label": "Conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Procedimento",
+        "Settore",
+        "Avvio",
+        "Termine di legge (giorni)",
+        "Scadenza",
+        "Giorni residui",
+        "Stato",
+        "Note"
+      ],
+      "rows": [
+        [
+          "SCIA per attività di vicinato",
+          "Tecnico",
+          "10/11/2026",
+          "30",
+          "10/12/2026",
+          "6",
+          "In scadenza",
+          "Verifica documentale programmata"
+        ],
+        [
+          "Permesso edilizio per edificio Lumo",
+          "Tecnico",
+          "15/09/2026",
+          "90",
+          "14/12/2026",
+          "10",
+          "In corso",
+          "Istruttoria tecnica"
+        ],
+        [
+          "Accesso agli atti amministrativi",
+          "Affari generali",
+          "03/11/2026",
+          "30",
+          "03/12/2026",
+          "-1",
+          "Oltre termine",
+          "In attesa di reperimento atti"
+        ],
+        [
+          "Contributo per iniziative di quartiere",
+          "Servizi alla persona",
+          "12/10/2026",
+          "60",
+          "11/12/2026",
+          "7",
+          "In scadenza",
+          "Valutazione in corso"
+        ],
+        [
+          "Rimborso tributo locale",
+          "Finanziario",
+          "20/09/2026",
+          "90",
+          "19/12/2026",
+          "15",
+          "In corso",
+          "Controllo della richiesta"
+        ],
+        [
+          "Autorizzazione uso sala civica",
+          "Affari generali",
+          "01/12/2026",
+          "15",
+          "16/12/2026",
+          "12",
+          "In corso",
+          "Documentazione completa"
+        ],
+        [
+          "Richiesta di occupazione temporanea",
+          "Polizia locale",
+          "01/10/2026",
+          "30",
+          "31/10/2026",
+          "-34",
+          "Oltre termine",
+          "Da definire il sopralluogo"
+        ],
+        [
+          "Iscrizione a servizio comunale",
+          "Servizi alla persona",
+          "18/11/2026",
+          "30",
+          "18/12/2026",
+          "14",
+          "Concluso",
+          "Esito comunicato il 02/12/2026"
+        ]
+      ],
+      "form": [
+        "Procedimento",
+        "Settore",
+        "Avvio",
+        "Termine di legge (giorni)",
+        "Scadenza",
+        "Giorni residui",
+        "Stato",
+        "Note"
+      ]
+    },
+    {
+      "id": "misure-organizzative",
+      "title": "Misure organizzative e di integrità",
+      "description": "Stato di attuazione delle misure organizzative e di prevenzione individuate per i processi dell’ente.",
+      "metrics": [
+        {
+          "label": "Misure monitorate",
+          "value": "8"
+        },
+        {
+          "label": "Non attuate",
+          "value": "2"
+        },
+        {
+          "label": "In corso",
+          "value": "3"
+        },
+        {
+          "label": "Attuate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Misura",
+        "Tipo",
+        "Processo a rischio",
+        "Settore",
+        "Responsabile",
+        "Indicatore di attuazione",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Rotazione delle attività di controllo",
+          "Generale",
+          "Controlli tecnici",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Turni aggiornati",
+          "30/11/2026",
+          "Non attuata"
+        ],
+        [
+          "Formazione su integrità e procedure",
+          "Generale",
+          "Gestione del personale",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "Partecipazioni registrate",
+          "18/12/2026",
+          "In corso"
+        ],
+        [
+          "Verifica dei conflitti di interesse",
+          "Specifica",
+          "Affidamenti di servizi",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Dichiarazioni verificate",
+          "15/12/2026",
+          "In corso"
+        ],
+        [
+          "Controlli a campione sulle liquidazioni",
+          "Specifica",
+          "Liquidazione spese",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "Campioni controllati",
+          "20/12/2026",
+          "In corso"
+        ],
+        [
+          "Tracciamento delle assegnazioni",
+          "Generale",
+          "Accesso ai servizi",
+          "Servizi alla persona",
+          "Responsabile Servizi alla persona",
+          "Assegnazioni registrate",
+          "01/12/2026",
+          "Non attuata"
+        ],
+        [
+          "Aggiornamento delle istruzioni operative",
+          "Specifica",
+          "Rilascio autorizzazioni",
+          "Polizia locale",
+          "Responsabile Polizia locale",
+          "Istruzioni riviste",
+          "22/12/2026",
+          "Da avviare"
+        ],
+        [
+          "Verifica periodica degli incarichi",
+          "Generale",
+          "Gestione degli incarichi",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "Verifiche concluse",
+          "25/11/2026",
+          "Attuata"
+        ],
+        [
+          "Riesame delle procedure di contributo",
+          "Specifica",
+          "Concessione contributi",
+          "Servizi alla persona",
+          "Responsabile Servizi alla persona",
+          "Procedure riesaminate",
+          "28/11/2026",
+          "Attuata"
+        ]
+      ],
+      "form": [
+        "Misura",
+        "Tipo",
+        "Processo a rischio",
+        "Settore",
+        "Responsabile",
+        "Indicatore di attuazione",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "decisioni-conferenza",
+      "title": "Conferenza dei responsabili",
+      "description": "Elenco delle decisioni delle sedute di ottobre, novembre e dicembre 2026, con settore incaricato e stato di attuazione.",
+      "metrics": [
+        {
+          "label": "Decisioni monitorate",
+          "value": "8"
+        },
+        {
+          "label": "Da attuare",
+          "value": "3"
+        },
+        {
+          "label": "In corso",
+          "value": "3"
+        },
+        {
+          "label": "Attuate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data seduta",
+        "Punto all’ordine del giorno",
+        "Decisione assunta",
+        "Settore incaricato",
+        "Responsabile",
+        "Scadenza attuazione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/10/2026",
+          "Tempi delle risposte ai cittadini",
+          "Predisporre un riepilogo mensile delle scadenze",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "30/11/2026",
+          "Attuata"
+        ],
+        [
+          "14/10/2026",
+          "Manutenzioni programmate",
+          "Rivedere le priorità degli interventi",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "15/12/2026",
+          "In corso"
+        ],
+        [
+          "14/10/2026",
+          "Controlli sulle spese",
+          "Definire un calendario dei controlli a campione",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "30/11/2026",
+          "Attuata"
+        ],
+        [
+          "11/11/2026",
+          "Aggiornamento delle procedure",
+          "Condividere le istruzioni operative aggiornate",
+          "Servizi alla persona",
+          "Responsabile Servizi alla persona",
+          "18/12/2026",
+          "In corso"
+        ],
+        [
+          "11/11/2026",
+          "Pianificazione dei controlli territoriali",
+          "Proporre un calendario coordinato",
+          "Polizia locale",
+          "Responsabile Polizia locale",
+          "20/12/2026",
+          "Da attuare"
+        ],
+        [
+          "11/11/2026",
+          "Obiettivi di fine anno",
+          "Segnalare gli obiettivi a rischio e le azioni correttive",
+          "Tutti i settori",
+          "Responsabile di settore",
+          "12/12/2026",
+          "In corso"
+        ],
+        [
+          "02/12/2026",
+          "Gestione degli accessi agli atti",
+          "Verificare le richieste oltre termine e assegnare priorità",
+          "Affari generali",
+          "Responsabile Affari generali",
+          "09/12/2026",
+          "Da attuare"
+        ],
+        [
+          "02/12/2026",
+          "Misure organizzative",
+          "Completare il monitoraggio delle misure in scadenza",
+          "Tutti i settori",
+          "Responsabile di settore",
+          "16/12/2026",
+          "Da attuare"
+        ]
+      ],
+      "form": [
+        "Data seduta",
+        "Punto all’ordine del giorno",
+        "Decisione assunta",
+        "Settore incaricato",
+        "Responsabile",
+        "Scadenza attuazione",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
