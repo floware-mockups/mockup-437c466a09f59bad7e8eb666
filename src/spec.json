@@ -1,6 +1,6 @@
 {
   "title": "Direzione dell’ente",
-  "description": "Quadro di comando per coordinare obiettivi, procedimenti, misure organizzative e decisioni dei responsabili di settore dell’ente immaginario Lumo Borgoverde. Situazione aggiornata al 04/12/2026; stati rappresentati con indicatori semaforici.",
+  "description": "Quadro di comando per coordinare obiettivi, procedimenti, misure organizzative e decisioni dei responsabili di settore del Comune di Borgoverde. Situazione aggiornata al 04/12/2026; stati rappresentati con indicatori semaforici.",
   "accent": "indigo",
   "pages": [
     {
@@ -122,7 +122,10 @@
         "Indicatore",
         "Valore atteso",
         "Valore attuale",
-        "Stato"
+        "Stato",
+        "Avanzamento %",
+        "Scadenza",
+        "Peso valutazione"
       ],
       "rows": [
         [
@@ -133,7 +136,10 @@
           "Atti digitalizzati",
           "90%",
           "82%",
-          "A rischio"
+          "A rischio",
+          "82%",
+          "31/12/2026",
+          "20"
         ],
         [
           "OB-02",
@@ -143,7 +149,10 @@
           "Giorni medi",
           "20",
           "18",
-          "In linea"
+          "In linea",
+          "90%",
+          "31/12/2026",
+          "15"
         ],
         [
           "OB-03",
@@ -153,7 +162,10 @@
           "Pratiche verificate",
           "60",
           "41",
-          "In ritardo"
+          "In ritardo",
+          "68%",
+          "20/12/2026",
+          "15"
         ],
         [
           "OB-04",
@@ -163,7 +175,10 @@
           "Servizi aggiornati",
           "12",
           "8",
-          "A rischio"
+          "A rischio",
+          "67%",
+          "22/12/2026",
+          "10"
         ],
         [
           "OB-05",
@@ -173,7 +188,10 @@
           "Controlli svolti",
           "48",
           "48",
-          "Raggiunto"
+          "Raggiunto",
+          "100%",
+          "15/12/2026",
+          "10"
         ],
         [
           "OB-06",
@@ -183,7 +201,10 @@
           "Fascicoli ordinati",
           "500",
           "500",
-          "Raggiunto"
+          "Raggiunto",
+          "100%",
+          "20/12/2026",
+          "10"
         ],
         [
           "OB-07",
@@ -193,7 +214,10 @@
           "Interventi conclusi",
           "35",
           "22",
-          "In ritardo"
+          "In ritardo",
+          "63%",
+          "28/12/2026",
+          "10"
         ],
         [
           "OB-08",
@@ -203,7 +227,10 @@
           "Scostamento massimo",
           "5%",
           "4%",
-          "In linea"
+          "In linea",
+          "80%",
+          "31/12/2026",
+          "10"
         ]
       ],
       "form": [
@@ -214,7 +241,10 @@
         "Indicatore",
         "Valore atteso",
         "Valore attuale",
-        "Stato"
+        "Stato",
+        "Avanzamento %",
+        "Scadenza",
+        "Peso valutazione"
       ]
     },
     {
@@ -261,7 +291,7 @@
           "Verifica documentale programmata"
         ],
         [
-          "Permesso edilizio per edificio Lumo",
+          "Permesso di costruire per edificio residenziale",
           "Tecnico",
           "15/09/2026",
           "90",
@@ -344,7 +374,7 @@
     },
     {
       "id": "misure-organizzative",
-      "title": "Misure organizzative e di integrità",
+      "title": "Misure anticorruzione",
       "description": "Stato di attuazione delle misure organizzative e di prevenzione individuate per i processi dell’ente.",
       "metrics": [
         {
@@ -580,6 +610,113 @@
         "Responsabile",
         "Scadenza attuazione",
         "Stato"
+      ]
+    },
+    {
+      "id": "guida",
+      "title": "Guida",
+      "description": "Istruzioni rapide per orientarsi nel cruscotto e usare le funzioni comuni.",
+      "metrics": [
+        {
+          "label": "Sezioni illustrate",
+          "value": "6"
+        },
+        {
+          "label": "Funzioni spiegate",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Sezione",
+        "Funzione",
+        "Come si usa",
+        "Suggerimento"
+      ],
+      "rows": [
+        [
+          "Cruscotto direzione",
+          "Riepilogo",
+          "Confronta indicatori e semafori per settore.",
+          "Parti dalle priorità rosse."
+        ],
+        [
+          "Obiettivi",
+          "Monitoraggio",
+          "Controlla avanzamento, scadenza e stato degli obiettivi.",
+          "Ordina per scadenza per individuare le urgenze."
+        ],
+        [
+          "Tempi dei procedimenti",
+          "Scadenze",
+          "Verifica giorni residui e stato dei procedimenti.",
+          "Dai priorità a quelli oltre termine."
+        ],
+        [
+          "Misure anticorruzione",
+          "Attuazione",
+          "Consulta responsabili, scadenze e stato delle misure.",
+          "Concentrati sulle misure non attuate."
+        ],
+        [
+          "Conferenza dei responsabili",
+          "Decisioni",
+          "Segui incarichi, scadenze e stato delle decisioni.",
+          "Controlla le decisioni da attuare."
+        ],
+        [
+          "Funzioni comuni",
+          "Semaforo",
+          "Indica a colpo d’occhio la situazione della riga.",
+          "Rosso richiede attenzione; verde indica regolarità."
+        ],
+        [
+          "Funzioni comuni",
+          "Filtri",
+          "Seleziona uno stato per restringere l’elenco.",
+          "Azzera il filtro per rivedere tutte le righe."
+        ],
+        [
+          "Funzioni comuni",
+          "Ricerca",
+          "Digita una parola per trovare le righe corrispondenti.",
+          "Prova il nome di un settore o un procedimento."
+        ],
+        [
+          "Funzioni comuni",
+          "Aggiungi",
+          "Compila il modulo e aggiungi una nuova riga.",
+          "Inserisci dati brevi e coerenti con le colonne."
+        ],
+        [
+          "Funzioni comuni",
+          "Dettaglio",
+          "Apri una riga per consultare tutti i suoi campi.",
+          "Usalo per leggere anche i campi non visibili in tabella."
+        ],
+        [
+          "Funzioni comuni",
+          "Cambia stato",
+          "Usa il comando sulla riga per aggiornarne lo stato.",
+          "Aggiorna lo stato dopo aver verificato l’avanzamento."
+        ],
+        [
+          "Funzioni comuni",
+          "Rimuovi",
+          "Rimuove la riga selezionata dalla tabella.",
+          "Verifica i dati prima di rimuoverla."
+        ],
+        [
+          "Funzioni comuni",
+          "Esportazione",
+          "Scarica un riepilogo della pagina e dei suoi dati.",
+          "Controlla l’elenco prima di esportare."
+        ]
+      ],
+      "form": [
+        "Sezione",
+        "Funzione",
+        "Come si usa",
+        "Suggerimento"
       ]
     }
   ],
